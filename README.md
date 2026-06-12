@@ -11,7 +11,7 @@ Hi, I’m chiefzz7 or Samuel Ramos 👋
 
 ### Backend
 
-  <img src="https://skillicons.dev/icons?i=nodejs,java,php,python,express,spring&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,next,laravel&perline=8" />
 </p>
 
 ### Database
@@ -33,7 +33,7 @@ Hi, I’m chiefzz7 or Samuel Ramos 👋
 
 # 📊 Estatísticas do GitHub
 
-![Samuel GitHub stats](https://github-readme-stats.vercel.app/api?username=chiefzz7&show_icons=true&theme=tokyonight)
+![Samuel GitHub stats](https://github-readme-stats.vercel.app/api?username=chiefzz7&show_icons=true&theme=tokyonight)   
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chiefzz7&layout=compact&theme=tokyonight)
 
@@ -53,11 +53,11 @@ Hi, I’m chiefzz7 or Samuel Ramos 👋
 
 # 🧠 Atualmente estudando
 
-- NodeJS, Express, Java & Spring Boot
+- Python, FastAPI, Node, Express, Next
 - Typescript, Vite, React & TailwindCSS
 - APIs REST, MQTT & WebSocket
 - MySQL & PostgreSQL
-- AWS, CI/CD, Linux & Docker
+- PyTest, AWS, CI/CD, Linux & Docker
 
 ---
 
