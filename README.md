@@ -1,69 +1,96 @@
-Hi, I’m chiefzz7 or Samuel Ramos 👋
+ <div align="center">
 
-![Flash Running](flash.gif)
+# Hi, I'm Samuel Ramos (chiefzz7) 👋
 
-## Samuel Ramos
-<strong>Software Developer | Backend Developer | DevOps & Cloud Learner</strong>
+### Full Stack Developer | Back-End Developer
 
----
+*Building solutions, exploring the potential of artificial intelligence and creating more secure systems.*
 
-## 🛠 Stack´s
+<img src="flash.gif" width="560" alt="Flash Running" />
 
-### Backend
+[![GitHub](https://img.shields.io/badge/GitHub-chiefzz7-181717?style=for-the-badge&logo=github)](https://github.com/chiefzz7)
+![Profile Views](https://komarev.com/ghpvc/?username=chiefzz7&color=blueviolet&style=for-the-badge)
 
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,next,laravel&perline=8" />
-</p>
-
-### Database
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongo&perline=6" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,vite,react,tailwind&perline=6" />
-</p>
-
-### DevOps & Infra
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,aws,vercel,docker&perline=6" />
-</p>
+</div>
 
 ---
 
-# 📊 Estatísticas do GitHub
+## 👨‍💻 Sobre mim
 
-![Samuel GitHub stats](https://github-readme-stats.vercel.app/api?username=chiefzz7&show_icons=true&theme=tokyonight)   
+Sou **Samuel Ramos**, estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por desenvolvimento de software, arquitetura de sistemas, inteligência artificial e cibersegurança.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chiefzz7&layout=compact&theme=tokyonight)
+Gosto de desenvolver aplicações, compreender como os sistemas funcionam por trás das interfaces e explorar tecnologias que conectam programação, automação e segurança.
 
----
+### 🎯 Áreas de interesse
 
-# 🔥 Streak de commits
+- **Full Stack Development:** criação de aplicações modernas, responsivas e escaláveis.
+- **Back-End Development:** APIs, arquitetura de sistemas, bancos de dados e integrações.
+- **AI Engineering:** modelos de IA, LLMs, agentes inteligentes e automação.
+- **DevSecOps:** desenvolvimento seguro, automação, infraestrutura em nuvem e práticas de segurança.
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=chiefzz7&theme=tokyonight)
-
----
-
-# 🐍 Snake das contribuições
-
-![snake gif](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
 
 ---
 
-# 🧠 Atualmente estudando
+## 🚀 Projetos em destaque
 
-- Python, FastAPI, Node, Express, Next
-- Typescript, Vite, React & TailwindCSS
-- APIs REST, MQTT & WebSocket
-- MySQL & PostgreSQL
-- PyTest, AWS, CI/CD, Linux & Docker
+#### [01 / AtipicTouch ↗](https://github.com/chiefzz7/atipic-touch)
+
+Plataforma desenvolvida para auxiliar mães de crianças não verbais com seletividade alimentar. O projeto integra aplicativo mobile, painel web, API e dispositivo embarcado, utilizando comunicação Bluetooth e MQTT para coleta e sincronização de dados. Uma solução baseada em Engenharia de Sistemas Híbridos (IoT + Nuvem).
+
+`Python` `FastAPI` `React Native` `Expo` `PostgreSQL` `ESP32` `MQTT` `NativeWind`
+
+#### [02 / Gestão de Horas Complementares ↗](https://github.com/chiefzz7/gestao-horas-complementares)
+
+Sistema web desenvolvido para a **Etec de Registro**, com o objetivo de gerenciar as horas de atividades complementares dos estudantes do curso **AMS**. A plataforma centraliza o envio de certificados, a análise e validação pelos professores e o acompanhamento da carga horária dos alunos, com controle de acesso por perfil e organização das atividades por grupos.
+
+`React` `Vite` `Node.js` `Express` `Prisma ORM` `PostgreSQL` `Tailwind CSS`
+
+#### [03 / CZZ CRM ↗](https://github.com/chiefzz7/czz-crm)
+
+CRM de vendas de cursos com gerenciamento de leads, funil comercial em Kanban, catálogo de cursos e painel de métricas. Possui autenticação JWT com renovação de tokens, histórico de interações e mecanismos de segurança como Rate Limiting, Content Security Policy (CSP), CORS restrito e Security Headers.
+
+`Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `JWT` `Tailwind CSS`
+
+*Integração com Supabase em desenvolvimento.*
 
 ---
 
-# 📫 Contato
+[Ver todos os repositórios →](https://github.com/chiefzz7?tab=repositories)
 
-📧 Email: sr1882939@gmail.com  
-🌎 GitHub: https://github.com/chiefzz7
+---
 
-![Profile views](https://komarev.com/ghpvc/?username=chiefzz7&color=blue)
+## 🧠 Atualmente estudando
+
+| Área | Tecnologias e conhecimentos |
+|---|---|
+| Back-End Development | Python, FastAPI, Node.js e Express |
+| Front-End Development | TypeScript, React, Next.js e Tailwind CSS |
+| APIs e comunicação | APIs REST, MQTT e WebSockets |
+| Bancos de dados | MySQL, PostgreSQL e MongoDB |
+| Artificial Intelligence | Python, LLMs, agentes de IA e engenharia de IA |
+| Testes de software | PyTest e testes automatizados |
+| DevSecOps | Linux, Docker, AWS, CI/CD e fundamentos de segurança |
+
+---
+
+## 📫 Entre em contato
+
+<div align="center">
+
+<a href="mailto:sr1882939@gmail.com">
+<img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/chiefzz7">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://samuelramos7.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio_Pessoal-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<br/>
+
+**"Build. Learn. Secure. Innovate."**
+
+Obrigado por visitar meu perfil! ⭐
+
+</div>
